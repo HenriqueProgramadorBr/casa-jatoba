@@ -1,6 +1,6 @@
 # Casa Jatobá
 
-**Projeto conceitual: a cafeteria é fictícia.** Parte do [web-portfolio](https://github.com/__GITHUB_USER__/web-portfolio).
+**Projeto conceitual: a cafeteria é fictícia.** Parte do [web-portfolio](https://github.com/HenriqueProgramadorBr/web-portfolio).
 
 Site de uma página para uma cafeteria, com o conceito de revista sobre o café da casa. HTML, CSS e JavaScript puros.
 
