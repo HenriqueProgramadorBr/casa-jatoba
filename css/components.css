@@ -1,0 +1,34 @@
+.pular { position: absolute; left: 1rem; top: -5rem; background: var(--cafe); color: var(--papel); padding: .75rem 1rem; z-index: 30; }
+.pular:focus { top: 1rem; color: var(--papel); }
+
+.aviso { margin: 0; background: var(--cafe); color: var(--papel); text-align: center; font-size: .875rem; padding: .35rem 1rem; }
+
+.topo { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .5rem var(--margem); background: var(--papel); border-bottom: 1px solid var(--fio); }
+.marca { font: 500 1.6rem/1 var(--serifa); text-decoration: none; display: inline-flex; align-items: center; gap: .3ch; min-height: 44px; margin: 0; }
+.marca em { color: var(--cereja); }
+.rodape .marca em { color: var(--mel); }
+.menu ul { display: flex; gap: clamp(1rem, 2.5vw, 2.25rem); }
+.menu a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.menu a:hover, .menu a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.menu-botao { display: none; min-height: 44px; min-width: 76px; font: 700 1rem var(--texto); background: none; color: var(--cafe); border: 1px solid var(--cafe); cursor: pointer; }
+
+.botao { display: inline-flex; align-items: center; min-height: 52px; padding: .7rem 1.6rem; background: var(--cereja); color: var(--papel); border: 0; border-radius: 999px; font: 700 1rem var(--texto); text-decoration: none; cursor: pointer; transition: background-color .25s, transform .25s; }
+.botao:hover { background: var(--cafe); color: var(--papel); transform: translateY(-2px); }
+.botao:disabled { opacity: .6; cursor: default; transform: none; }
+.link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+
+.chapeu { color: var(--cereja); font: italic 1.15rem var(--serifa); margin-bottom: .5rem; }
+.secao { padding: var(--respiro) var(--margem); }
+
+.js .revelar { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.js .revelar.visivel { opacity: 1; transform: none; }
+
+@media (max-width: 759px) {
+  .js .menu-botao { display: block; }
+  .js .menu { display: none; position: absolute; inset: 100% 0 auto 0; height: calc(100dvh - 100%); overflow-y: auto; background: var(--papel); padding: 1.5rem var(--margem); }
+  .js .menu.aberto { display: block; }
+  .menu ul { flex-direction: column; gap: 0; }
+  .js .menu a { width: 100%; font: 2rem var(--serifa); padding-block: .75rem; border-bottom: 1px solid var(--fio); }
+  html:not(.js) .topo { position: static; flex-wrap: wrap; }
+  html:not(.js) .menu ul { flex-direction: row; flex-wrap: wrap; }
+}

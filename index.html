@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Jatobá | Cafeteria (projeto conceitual)</title>
+  <meta name="description" content="Cafeteria fictícia de clima editorial: cardápio demonstrativo, café coado, quitutes e uma mesa sem pressa. Projeto conceitual de portfólio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F4EEE3">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Casa Jatobá, uma cafeteria para ler devagar">
+  <meta property="og:description" content="Projeto conceitual: cafeteria fictícia.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <aside class="aviso" aria-label="Aviso">Projeto conceitual · a Casa Jatobá não existe</aside>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">Casa <em>Jatobá</em></a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#a-casa">A casa</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#visite">Visite</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="capa" aria-labelledby="t-capa">
+      <div class="capa-texto">
+        <p class="edicao">A revista da casa · cafeteria</p>
+        <h1 id="t-capa">Café coado<br>sem <em>pressa</em><br>de acabar.</h1>
+        <p class="linha-fina">Uma cafeteria de bairro, imaginada para quem gosta de sentar, ler e pedir mais uma xícara.</p>
+        <p class="acoes"><a class="botao" href="#cardapio">Ver o cardápio</a> <a class="link" href="#visite">Planejar a visita</a></p>
+      </div>
+      <figure class="capa-arte">
+        <img src="assets/img/capa.svg" width="1000" height="1250" alt="Ilustração de uma xícara vista de cima, cercada por ramos de café com frutos vermelhos." fetchpriority="high">
+        <figcaption>Na capa: a xícara da casa e o ramo do cafeeiro.</figcaption>
+      </figure>
+    </section>
+
+    <section id="a-casa" class="materia secao" aria-labelledby="t-casa">
+      <header class="materia-titulo revelar">
+        <p class="chapeu">A casa</p>
+        <h2 id="t-casa">Uma mesa que espera o café ficar pronto</h2>
+      </header>
+      <div class="materia-texto revelar">
+        <p class="capitular">Na Casa Jatobá, o café começa antes da água. Começa no grão moído na hora, no filtro escaldado e no tempo de esperar a última gota cair. A ideia da casa é simples: servir devagar o que foi feito com cuidado.</p>
+        <p>O salão foi pensado como uma sala de leitura, com madeira, luz de janela e mesas que aceitam um livro aberto. Há lugar para a conversa longa e para quem prefere o silêncio.</p>
+        <blockquote>Sente. O café vem quando estiver bom.</blockquote>
+      </div>
+      <figure class="materia-figura revelar">
+        <img src="assets/img/coador.svg" width="800" height="1000" loading="lazy" alt="Ilustração de um coador de café gotejando em uma jarra de vidro.">
+        <figcaption>Coado na hora, uma jarra por mesa.</figcaption>
+      </figure>
+    </section>
+
+    <section id="cardapio" class="cardapio secao" aria-labelledby="t-cardapio">
+      <div class="folha">
+        <p class="chapeu">Caderno 2</p>
+        <h2 id="t-cardapio">Cardápio</h2>
+        <p class="nota">Itens e preços demonstrativos.</p>
+        <div class="abas" role="tablist" aria-label="Categorias do cardápio" hidden>
+          <button type="button" role="tab" id="aba-cafes" aria-controls="p-cafes">Cafés</button>
+          <button type="button" role="tab" id="aba-gelados" aria-controls="p-gelados">Gelados</button>
+          <button type="button" role="tab" id="aba-mesa" aria-controls="p-mesa">Da cozinha</button>
+        </div>
+        <div id="p-cafes" class="painel">
+          <h3>Cafés quentes</h3>
+          <ul class="itens">
+            <li><span class="nome">Espresso</span><span class="preco">R$ 8</span><p>Curto, encorpado, com final de cacau.</p></li>
+            <li><span class="nome">Coado da casa</span><span class="preco">R$ 12</span><p>Na jarra, para uma ou duas xícaras.</p></li>
+            <li><span class="nome">Cappuccino</span><span class="preco">R$ 15</span><p>Espresso, leite vaporizado e canela se você quiser.</p></li>
+            <li><span class="nome">Mocha de rapadura</span><span class="preco">R$ 18</span><p>Chocolate, rapadura e leite cremoso.</p></li>
+          </ul>
+        </div>
+        <div id="p-gelados" class="painel">
+          <h3>Gelados</h3>
+          <ul class="itens">
+            <li><span class="nome">Cold brew</span><span class="preco">R$ 16</span><p>Extraído a frio por dezoito horas.</p></li>
+            <li><span class="nome">Tônica com espresso</span><span class="preco">R$ 18</span><p>Com rodela de laranja.</p></li>
+            <li><span class="nome">Latte gelado</span><span class="preco">R$ 17</span><p>Leite, gelo e dose dupla.</p></li>
+          </ul>
+        </div>
+        <div id="p-mesa" class="painel">
+          <h3>Da cozinha</h3>
+          <ul class="itens">
+            <li><span class="nome">Pão de queijo (3)</span><span class="preco">R$ 14</span><p>Assado em pequenas fornadas.</p></li>
+            <li><span class="nome">Bolo de fubá com goiabada</span><span class="preco">R$ 13</span><p>Fatia generosa.</p></li>
+            <li><span class="nome">Pão na chapa</span><span class="preco">R$ 11</span><p>Com manteiga, do jeito certo.</p></li>
+            <li><span class="nome">Tostada de queijo e mel</span><span class="preco">R$ 22</span><p>Pão de fermentação natural.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="notas secao" aria-labelledby="t-notas">
+      <p class="chapeu">Notas de margem</p>
+      <h2 id="t-notas">O que a casa leva a sério</h2>
+      <div class="notas-grade">
+        <article class="revelar"><h3>Moído no pedido</h3><p>O grão só vira pó depois que você escolhe a bebida.</p></article>
+        <article class="revelar"><h3>Cozinha curta</h3><p>Poucos itens, preparados em fornadas pequenas ao longo do dia.</p></article>
+        <article class="revelar"><h3>Permanência bem-vinda</h3><p>Tomadas perto das mesas, água à vontade e nenhuma pressa na conta.</p></article>
+      </div>
+    </section>
+
+    <section id="galeria" class="galeria secao" aria-labelledby="t-galeria">
+      <p class="chapeu">Ensaio ilustrado</p>
+      <h2 id="t-galeria">Da planta à mesa</h2>
+      <ul class="mosaico">
+        <li class="g1 revelar"><a href="assets/img/ramo.svg" data-ampliar><img src="assets/img/ramo.svg" width="1000" height="750" loading="lazy" alt="Ramo de cafeeiro com folhas e frutos vermelhos."><span>O ramo</span></a></li>
+        <li class="g2 revelar"><a href="assets/img/graos.svg" data-ampliar><img src="assets/img/graos.svg" width="800" height="800" loading="lazy" alt="Grãos de café torrados espalhados."><span>A torra</span></a></li>
+        <li class="g3 revelar"><a href="assets/img/pao-de-queijo.svg" data-ampliar><img src="assets/img/pao-de-queijo.svg" width="1000" height="750" loading="lazy" alt="Três pães de queijo em um prato."><span>A fornada</span></a></li>
+        <li class="g4 revelar"><a href="assets/img/bolo.svg" data-ampliar><img src="assets/img/bolo.svg" width="800" height="800" loading="lazy" alt="Fatia de bolo em um prato."><span>O bolo do dia</span></a></li>
+        <li class="g5 revelar"><a href="assets/img/mesa.svg" data-ampliar><img src="assets/img/mesa.svg" width="1000" height="750" loading="lazy" alt="Mesa redonda com uma xícara ao lado de uma janela."><span>A mesa da janela</span></a></li>
+      </ul>
+      <dialog class="visor" aria-label="Imagem ampliada">
+        <form method="dialog"><button class="visor-fechar">Fechar</button></form>
+        <figure><img src="assets/img/ramo.svg" alt=""><figcaption></figcaption></figure>
+      </dialog>
+    </section>
+
+    <section id="visite" class="visite secao" aria-labelledby="t-visite">
+      <div class="revelar">
+        <p class="chapeu">Serviço</p>
+        <h2 id="t-visite">Visite</h2>
+        <p class="selo">Endereço e horários fictícios</p>
+        <address>Alameda dos Jatobás, 00<br>Bairro Imaginário · Cidade Fictícia</address>
+        <dl class="horarios">
+          <div><dt>Terça a sexta</dt><dd>8h às 19h</dd></div>
+          <div><dt>Sábado e domingo</dt><dd>9h às 18h</dd></div>
+          <div><dt>Segunda</dt><dd>Fechado</dd></div>
+        </dl>
+      </div>
+      <figure class="mapa revelar">
+        <svg viewBox="0 0 600 420" role="img" aria-labelledby="mapa-titulo">
+          <title id="mapa-titulo">Mapa desenhado de um bairro imaginário, com a Casa Jatobá ao lado de uma praça.</title>
+          <rect width="600" height="420" fill="#E7DAC3"/>
+          <rect x="330" y="40" width="220" height="150" rx="8" fill="#4A5A3A"/>
+          <g stroke="#F4EEE3" stroke-width="26" fill="none"><path d="M0 225H600M300 0V420M0 90L300 130M450 225L520 420"/></g>
+          <circle cx="262" cy="190" r="17" fill="#8E2F2A"/>
+          <g font-family="Karla, sans-serif" font-size="19" fill="#2B1B14">
+            <text x="24" y="258">Alameda dos Jatobás</text>
+            <text x="372" y="120" fill="#F4EEE3">Praça da Sombra</text>
+            <text x="110" y="180" font-weight="700">Casa Jatobá</text>
+          </g>
+        </svg>
+        <figcaption>Mapa ilustrativo. O lugar não existe.</figcaption>
+      </figure>
+    </section>
+
+    <section id="contato" class="contato secao" aria-labelledby="t-contato">
+      <div>
+        <p class="chapeu">Cartas à redação</p>
+        <h2 id="t-contato">Escreva para a casa</h2>
+        <p>Formulário demonstrativo: os dados são validados no seu navegador e <strong>não são enviados nem guardados</strong>.</p>
+      </div>
+      <form class="formulario" novalidate>
+        <noscript><p>A demonstração do formulário requer JavaScript.</p></noscript>
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" autocomplete="name" required minlength="2" aria-describedby="e-nome">
+          <p class="erro" id="e-nome"></p>
+        </div>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+          <p class="erro" id="e-email"></p>
+        </div>
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" required minlength="10" aria-describedby="e-mensagem"></textarea>
+          <p class="erro" id="e-mensagem"></p>
+        </div>
+        <button class="botao" type="submit" disabled>Testar envio</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="marca">Casa <em>Jatobá</em></p>
+    <p>Projeto conceitual de portfólio. Negócio, endereço, preços e horários são fictícios. Ilustrações originais.</p>
+    <p><a href="#inicio">Voltar à capa</a></p>
+  </footer>
+</body>
+</html>

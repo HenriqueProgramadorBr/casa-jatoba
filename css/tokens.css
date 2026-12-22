@@ -1,0 +1,20 @@
+@font-face { font-family: "Fraunces"; src: url("../assets/fonts/fraunces-latin-opsz-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("../assets/fonts/fraunces-latin-opsz-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Karla"; src: url("../assets/fonts/karla-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --papel: #F4EEE3;
+  --papel-fundo: #E7DAC3;
+  --cafe: #2B1B14;
+  --cereja: #8E2F2A;
+  --folha: #4A5A3A;
+  --mel: #D9A25A; /* só sobre --cafe */
+  --fio: rgb(43 27 20 / .28);
+  --campo-borda: #7A675C;
+
+  --serifa: "Fraunces", Georgia, serif;
+  --texto: "Karla", system-ui, sans-serif;
+
+  --margem: clamp(1.25rem, 5vw, 5rem);
+  --respiro: clamp(4rem, 10vw, 8.5rem);
+}
